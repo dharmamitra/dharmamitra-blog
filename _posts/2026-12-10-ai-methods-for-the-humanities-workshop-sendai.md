@@ -41,7 +41,7 @@ Kengo Harimoto spoke on "Vibe Humanities"; Marcus Bingenheimer covered running L
 
 ## Wednesday, December 9: Agents and skills
 
-Kwok-leong Tang and Kevin Lin of Harvard's Digital China Initiative spent the final day on agents and skills for humanities research.
+Kwok-leong Tang and Kevin Lin of Harvard's Digital China Initiative spent the final day on agents and skills for humanities research, teaching how to setup and use local agentic environments to OCR documents and further tasks for East Asian material. 
 
 ## Thank you
 
