@@ -45,10 +45,6 @@ Kwok-leong Tang and Kevin Lin of Harvard's Digital China Initiative spent the fi
 
 ## Thank you
 
-Thank you to everyone who taught and spoke, to the participants for their questions and their projects, and to the CIJS staff and Tohoku University's URA team, who kept five days running smoothly. The project is supported by Schmidt Sciences through its AI and the Humanities initiative.
+Thank you to everyone who taught and spoke, to the participants for their questions and their projects, and to the CIJS staff and Tohoku University's URA team. The project is supported by Schmidt Sciences through its AI and the Humanities initiative.
 
-Slides, notebooks, example data and photos are open to everyone:
-
-**[workshop-data.dharmamitra.org](https://workshop-data.dharmamitra.org)**
-
-The full-resolution photo gallery is at [workshop-data.dharmamitra.org/photos](https://workshop-data.dharmamitra.org/photos/).
+¥
