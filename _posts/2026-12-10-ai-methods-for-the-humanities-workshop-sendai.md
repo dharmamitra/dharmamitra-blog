@@ -1,5 +1,5 @@
 ---
-title: "Five days in Sendai: the International Workshop on AI Methods for the Humanities"
+title: "¥International Workshop on AI Methods for the Humanities at Tohoku University"
 date: 2026-12-10
 author: Dharmamitra Project 
 category: news
