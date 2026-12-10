@@ -21,11 +21,7 @@ Sebastian Nehrdich (Tohoku University) and James Robson, Director of the Harvard
 
 Khatchig Mouradian (Columbia / Library of Congress) introduced his research on two Armenian midwives and their birth ledgers, and led a hands-on session on midwifery discourse in Armenian, Arabic and Turkish sources. Kevin Lin (Harvard) showed text search that runs in the browser. Donald Sturgeon (Durham) asked how AI reads the Chinese classics and, with Junzi Li (Northeastern), showed how to evaluate AI output and how model memory and data leakage can distort results. The afternoon went to retrieval exercises on example corpora in four languages and to group discussions.
 
-<div style="display: flex; gap: 8px; align-items: stretch; margin: 1.5em 0;">
-  <img src="{{ '/assets/images/AI_Humanities_workshop_talk.jpg' | relative_url }}" alt="A speaker gesturing during his talk" style="flex: 1; width: 0; aspect-ratio: 3 / 4; object-fit: cover; margin: 0;">
-  <img src="{{ '/assets/images/AI_Humanities_workshop_demo.jpg' | relative_url }}" alt="A live demo at the lectern with a laptop" style="flex: 1; width: 0; aspect-ratio: 3 / 4; object-fit: cover; margin: 0;">
-  <img src="{{ '/assets/images/AI_Humanities_workshop_discussion.jpg' | relative_url }}" alt="A participant asking a question from the floor" style="flex: 1; width: 0; aspect-ratio: 3 / 4; object-fit: cover; margin: 0;">
-</div>
+![Three moments from the sessions: a talk, a live demo at the lectern, and a question from the floor]({{ '/assets/images/AI_Humanities_workshop_sessions.jpg' | relative_url }})
 
 ## Monday, December 7: Public symposium
 
