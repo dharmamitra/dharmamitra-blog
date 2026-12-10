@@ -27,7 +27,7 @@ Khatchig Mouradian (Columbia / Library of Congress) introduced his research on t
 
 The third day was the public symposium "AI and Digital Humanities for Classical Texts". Hiroaki Adachi, Director of Tohoku University's Center for Integrated Japanese Studies (CIJS), and James Robson welcomed the audience; Peter Bol and Sebastian Nehrdich introduced the project and the Dharmamitra platform. Keynotes came from Tarin Clanuwat (Sakana AI) and Asanobu Kitamoto (National Institute of Informatics / CODH).
 
-So Miyagawa (Tsukuba), Masahiro Shimoda (Musashino / Tokyo), Christian Wittern (Kyoto), Naoya Iwata (Nagoya), David Smith (Northeastern), Marcus Bingenheimer (Temple), Donald Sturgeon (Durham) and Kiyonori Nagasaki (Keio / International Institute for Digital Humanities) presented work ranging from Ancient Egyptian and Coptic to Greek and Latin, classical Chinese and the Buddhist canon. The full list of presentations with their abstracts is [here](https://ai2026.dharmamitra.org/#speakers)
+So Miyagawa (Tsukuba), Masahiro Shimoda (Musashino / Tokyo), Christian Wittern (Kyoto), Naoya Iwata (Nagoya), David Smith (Northeastern), Marcus Bingenheimer (Temple), Donald Sturgeon (Durham) and Kiyonori Nagasaki (Keio / International Institute for Digital Humanities) presented work ranging from Ancient Egyptian and Coptic to Greek and Latin, classical Chinese and the Buddhist canon. The full list of presentations with their abstracts is [here](https://ai2026.dharmamitra.org/#speakers).
 
 ![Speakers seated together for a panel discussion]({{ '/assets/images/AI_Humanities_workshop_panel.jpg' | relative_url }})
 
