@@ -1,22 +1,19 @@
 ---
 title: "Five days in Sendai: the International Workshop on AI Methods for the Humanities"
 date: 2026-12-10
-author: Dharmamitra Project
+author: Dharmamitra Project 
 category: news
 description: >-
   From December 5 to 9, Tohoku University and the Harvard-Yenching Institute hosted the International Workshop on AI Methods for the Humanities in Sendai.
-  A look back at the week, day by day, with links to the slides, notebooks, example data and photos.
 ---
 
-Five days in Sendai, a room full of laptops, and a lot of classical texts.
-
-From December 5 to 9, Tohoku University and the Harvard-Yenching Institute hosted the International Workshop on AI Methods for the Humanities. Graduate students and early-career scholars from across Japan spent the week with an international teaching team, testing what AI can and cannot do for Tibetan, Sanskrit, Chinese, Arabic, Armenian, Greek and Hebrew texts. The team came from the Schmidt Sciences project "Connectivity and Individuality in Textual Traditions", led by Peter Bol (Harvard), and was joined by guest speakers from Japan and abroad.
+From December 5 to 9, Tohoku University and the Harvard-Yenching Institute hosted an International Workshop on AI Methods for the Humanities. Graduate students and early-career scholars from across Japan and abroad spent the week with an international teaching team, testing what AI can (and cannot) do for Tibetan, Sanskrit, Chinese, Arabic, Armenian, Greek and Hebrew texts. The team came from the Schmidt Sciences project "Connectivity and Individuality in Textual Traditions", led by Peter Bol (Harvard), and was joined by guest speakers from within and outside of Japan.
 
 ![Group photo of the workshop participants under autumn maples]({{ '/assets/images/AI_Humanities_workshop_group_photo.jpg' | relative_url }})
 
 ## Saturday, December 5: Foundations
 
-Sebastian Nehrdich (Tohoku University) and James Robson, Director of the Harvard-Yenching Institute, opened the week. Peter Bol traced the path from traditional digital humanities to DH with AI. Unso Jo (Cornell) and David Smith (Northeastern) set today's language models in their long history. Yehuda Halper (Bar-Ilan) showed critical editions written as code, with Aristotelian commentaries as the test case. Ayub Nur and Eric Bennett (Northeastern) led the hands-on session on multilingual retrieval and machine translation.
+Sebastian Nehrdich (Tohoku University) and James Robson, Director of the Harvard-Yenching Institute, opened the week. Peter Bol traced the path from traditional digital humanities to DH with AI. Unso Jo (Cornell) and David Smith (Northeastern) gave an overview of the historical context of today's large language models. Yehuda Halper (Bar-Ilan) showed digital critical editions in easy-to-use markup, with Aristotelian commentaries as the test case. Ayub Nur and Eric Bennett (Northeastern) led the hands-on session on multilingual retrieval and machine translation.
 
 ![A full lecture room of participants with laptops]({{ '/assets/images/AI_Humanities_workshop_room.jpg' | relative_url }})
 
@@ -34,13 +31,13 @@ Khatchig Mouradian (Columbia / Library of Congress) introduced his research on t
 
 The third day was the public symposium "AI and Digital Humanities for Classical Texts". Hiroaki Adachi, Director of Tohoku University's Center for Integrated Japanese Studies (CIJS), and James Robson welcomed the audience; Peter Bol and Sebastian Nehrdich introduced the project and the Dharmamitra platform. Keynotes came from Tarin Clanuwat (Sakana AI) and Asanobu Kitamoto (National Institute of Informatics / CODH).
 
-So Miyagawa (Tsukuba), Masahiro Shimoda (Musashino / Tokyo), Christian Wittern (Kyoto), Naoya Iwata (Nagoya), David Smith (Northeastern), Marcus Bingenheimer (Temple), Donald Sturgeon (Durham) and Kiyonori Nagasaki (Keio / International Institute for Digital Humanities) presented work ranging from Ancient Egyptian and Coptic to Greek and Latin, classical Chinese and the Buddhist canon.
+So Miyagawa (Tsukuba), Masahiro Shimoda (Musashino / Tokyo), Christian Wittern (Kyoto), Naoya Iwata (Nagoya), David Smith (Northeastern), Marcus Bingenheimer (Temple), Donald Sturgeon (Durham) and Kiyonori Nagasaki (Keio / International Institute for Digital Humanities) presented work ranging from Ancient Egyptian and Coptic to Greek and Latin, classical Chinese and the Buddhist canon. The full list of presentations with their abstracts is [here](https://ai2026.dharmamitra.org/#speakers)
 
 ![Speakers seated together for a panel discussion]({{ '/assets/images/AI_Humanities_workshop_panel.jpg' | relative_url }})
 
 ## Tuesday, December 8: Local models and agentic workflows
 
-Kengo Harimoto spoke on "Vibe Humanities"; Marcus Bingenheimer covered running LLMs locally, with a hands-on session; and Sebastian Nehrdich presented Dharmamitra, its data, and its integration into agentic workflows with OpenCode and other environments. In the afternoon participants ran a research agent on their own computers and worked in teams on their own projects.
+Kengo Harimoto spoke on "Vibe Humanities"; Marcus Bingenheimer covered running LLMs locally, with a hands-on session; and Sebastian Nehrdich presented Dharmamitra, its data, and its integration into agentic workflows with OpenCode. In the afternoon participants ran a research agent on their own computers and worked in teams on their own projects.
 
 ## Wednesday, December 9: Agents and skills
 
