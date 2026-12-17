@@ -2,6 +2,7 @@
 title: "MITRA-lexicon: Lexica of Attested Translations from Sanskrit into English, Tibetan and Chinese"
 date: 2026-10-19
 author: Sebastian Nehrdich
+category: research
 tags: [release, research, lexicography, Sanskrit, Tibetan, Chinese]
 description: >-
   MITRA-lexicon is a new automatically created lexical resource that aligns corresponding words across the four languages Sanskrit, Tibetan, Chinese, and English, and makes corpus-wide discovery and contextual reference lookup possible.
