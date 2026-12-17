@@ -1,6 +1,6 @@
 ---
 title: "MITRA-lexicon: Lexica of Attested Translations from Sanskrit into English, Tibetan and Chinese"
-date: 2026-10-19
+date: 2026-12-18
 author: Sebastian Nehrdich
 category: research
 tags: [release, research, lexicography, Sanskrit, Tibetan, Chinese]
