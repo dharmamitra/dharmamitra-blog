@@ -27,6 +27,10 @@ markdown: kramdown
 highlighter: rouge
 permalink: /:year/:month/:day/:title/
 timezone: Etc/UTC
+# Publish posts as soon as they are pushed, even if their date is still ahead
+# of the build clock (UTC). Without this, a post dated "today" in Japan is
+# skipped until 00:00 UTC.
+future: true
 
 # Show the N most recent posts on the home page (0 = all)
 paginate: 0
